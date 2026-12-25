@@ -11,6 +11,7 @@ class RiskLevel(str, Enum):
     MODERATE = "moderate"
     HIGH = "high"
     VERY_HIGH = "very_high"
+    UNKNOWN = "unknown"
 
 
 class RiskFactor(BaseModel):
